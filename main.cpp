@@ -130,7 +130,7 @@ return IncludeEndDay ? ++Days : Days;
 
 bool isValidate(stDate Date)
 {
-    return (Date.Day>daysinMonth(Date.Month,Date.Year))? false : (Date.Month>12&&Date.Month<1)? false :
+    return (Date.Day>daysinMonth(Date.Month,Date.Year))? false : (Date.Month>12||Date.Month<1)? false :
 
     (Date.Year<=0)? false : true;
 }
